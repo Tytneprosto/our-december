@@ -3,7 +3,7 @@
 <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#0e4b40"><meta name="robots" content="noindex,nofollow,noarchive,nosnippet,noimageindex">
 <meta name="referrer" content="no-referrer">
-<meta property="og:title" content="Тебе под ёлку 🎄"><meta property="og:description" content="Десять зимних историй со звуком">
+<meta property="og:title" content="Тебе под ёлку 🎄"><meta property="og:description" content="Двенадцать зимних историй со звуком">
 <meta property="og:type" content="website"><meta property="og:image" content="https://tytneprosto.github.io/our-december/december.jpg?v=2"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="Зайка и пёсик под новогодней гирляндой"><meta name="twitter:card" content="summary_large_image"><link rel="icon" type="image/png" href="heart.png"><link rel="apple-touch-icon" href="heart.png">
 <title>Тебе под ёлку 🎄</title>
 <style>
@@ -38,7 +38,7 @@ window.addEventListener("hashchange",()=>location.reload());
  const key=await crypto.subtle.importKey('raw',keyBytes,{name:'AES-GCM'},false,['decrypt']);
  let data,markup;
  try{
-  const response=await fetch('./winter.bin?v=2',{referrerPolicy:'no-referrer',cache:'no-store'});
+  const response=await fetch('./winter.bin?v=3',{referrerPolicy:'no-referrer',cache:'no-store'});
   if(!response.ok)throw Error('load');
   data=new Uint8Array(await response.arrayBuffer());
   if(data.byteLength<1000000)throw Error('load');
